@@ -1,0 +1,54 @@
+# Speech Emotion Recognition - Instructions
+
+## Setup and Installation
+
+1. Install required dependencies:
+   ```
+   pip install -r requirements.txt
+   ```
+
+2. Install Streamlit (for the web application):
+   ```
+   pip install streamlit
+   ```
+
+## Running the Application
+
+### To run the Streamlit web application:
+```
+streamlit run app.py
+```
+
+This will start the web server and provide URLs to access the application in your browser.
+
+### To run the speech emotion recognition script directly:
+```
+python speech_emotion_recognition.py
+```
+
+## Directory Structure
+
+- `app.py` - Streamlit web application
+- `speech_emotion_recognition.py` - Core speech emotion recognition logic
+- `requirements.txt` - List of required Python packages
+- `voices/` - Directory containing the RAVDESS dataset
+- `dataset/` - Additional dataset directory
+
+## Usage
+
+1. For the web application:
+   - Run `streamlit run app.py`
+   - Open your browser to the provided URL
+   - Upload a WAV or MP3 audio file
+   - View the predicted emotion and gender
+
+2. For direct script execution:
+   - Run `python speech_emotion_recognition.py`
+   - The script will process the available dataset files
+   - Results will be displayed in the terminal
+
+## Notes
+
+- The application currently uses placeholder models for demonstration
+- Actual trained models would be needed for production use
+- The RAVDESS dataset should be placed in the `voices/` directory
